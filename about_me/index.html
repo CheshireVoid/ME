@@ -3,119 +3,155 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Обо мне</title>
-    <link rel="stylesheet" href="style.css">
+    <title>about_me</title>
+    <link rel="stylesheet" href="css.css">
+    <script src="js.js" defer></script>
 </head>
 <body>
 
-<header>
-    <nav><a href="#">Главная</a></nav>
-    <nav><a href="#">Факты</a></nav>
-    <nav><a href="#">Информация</a></nav>
-    <nav><a href="#">Видео</a></nav>
-</header>
+    <!-- навигейшн -->
+    <header>
+        <nav><a href="#about_me" class="wtext">About me</a></nav>
+        <nav><a href="#jdm" class="wtext">JDM</a></nav>
+        <nav><a href="#dnd" class="wtext">DnD</a></nav>
+        <nav><a href="#budha" class="wtext">Budha</a></nav>
+    </header>
 
-<main>
-    <!-- Блок приветствия -->
-    <section class="welcome">
-        <div class="foto">
-            <img src="./img/image.png" alt="КОТЕ">
-        </div>
-        <div class="flex">
-            <h1 class="title">Мое имя: Жмяк</h1>
-            <p class="description">и это мой сайт</p>
-        </div>
-    </section>
-
-    <!-- Выпадающие списки -->
-    <section class="select-block">
-        <select name="coolness" id="coolness" class="select-item">
-            <option value="cool">крут</option>
-            <option value="very-cool" selected>оч крут</option>
-            <option value="not-so-cool">не оч крут</option>
-        </select>
-        <select name="letters" id="letters" class="select-item">
-            <option class="option" value="Z">Z</option>
-            <option class="option" value="O">O</option>
-            <option class="option" value="V">V</option>
-        </select>
-    </section>
-
-    <!-- Первые три горизонтальные карточки -->
-    <div class="cartochki">
-        <section class="cartochka">
-            <div class="cart-img">
-                <img src="./img/artworks-000298749006-5gqxt7-t500x500.jpg" alt="второй кот в хлебе">
+    <main>
+        <!-- блок приветствия -->
+        <section id="about_me" class="me">
+            <div class="foto_boxbox">
+                <div class="foto_box">
+                    <img class="foto" src="png/chuvak.jpg" alt="я">
+                </div>
             </div>
-            <div class="card-text">
-                <h2 class="title">Это ещё кот в хлебе</h2>
-                <p class="description">он реально крут</p>
+            <div class="wtext">
+                <h1>Да это я</h1>
+                <p>и это мой сайтик/полегон</p>
+                
+                <!-- реверс-карточка -->
+                <div class="card_revers">
+                    <p>Зацените чувака на фоне</p>
+                </div>
             </div>
         </section>
 
-        <section class="cartochka">
-            <div class="cart-img">
-                <img src="./img/images.jpg" alt="удивлённый кот">
+        <!-- узкий раздел с музыкой -->
+        <section class="music_box">
+            <h2 class="wtext">выберите трек так чисто для фона</h2>
+            <select id="bg_music_select" class="music_select">
+                <option>Выкл</option>
+                <option value="music/Импала.mp3">Импала</option>
+                <option value="music/Эгоизм.mp3">Эгоизм</option>
+                <option value="music/Чилл.mp3">Чилл</option>
+            </select>
+            <audio id="bg_audio" loop></audio>
+        </section>
+
+        <!-- раздел JDM -->
+        <section id="jdm" class="JDM">
+            <div class="jdm_head">
+                <div class="wtext">
+                    <h1>никак не пойму</h1>
+                    <p>почему автопром такой скучный стал</p>
+                </div>
+                <div class="foto_boxbox">
+                    <div class="foto_box jdm_foto_box">
+                        <img class="foto" src="png/me.png" alt="газета">
+                    </div>
+                </div>
             </div>
-            <div class="card-text">
-                <h2 class="title">Этот кот крайне удивлён</h2>
-                <p class="description">он тоже хорош в своем непонимании</p>
+
+            <!-- карточки с видео -->
+            <div class="video_grid">
+                <div class="card_box">
+                    <video class="video_item" src="video/1.mp4" controls muted loop playsinline></video>
+                    <p>Клип 01</p>
+                </div>
+                <div class="card_box">
+                    <video class="video_item" src="video/2.mp4" controls muted loop playsinline></video>
+                    <p>Клип 02</p>
+                </div>
+                <div class="card_box">
+                    <video class="video_item" src="video/3.mp4" controls muted loop playsinline></video>
+                    <p>Клип 03</p>
+                </div>
+            </div>
+
+            <!-- карточка с красной машиной -->
+            <div class="card_box car_card">
+                <div class="car_foto_box">
+                    <img class="foto" src="png/red_car.jpg" alt="красная машина">
+                </div>
+                <div class="car_text">
+                    <h2>ХЗ</h2>
+                    <p>Иногда я думаю, что если бы чуть больше людей самовыражались через свои автомобили - города были бы гораздо менее унылыми...</p>
+                </div>
             </div>
         </section>
 
-        <section class="cartochka">
-            <div class="cart-img">
-                <img src="./img/image copy.png" alt="заспанный кот">
-            </div>
-            <div class="card-text">
-                <h2 class="title">Этот кот крайне сплюч</h2>
-                <p class="description">он невероятен в своем невдуплении</p>
+        <!-- раздел DnD -->
+        <section id="dnd" class="DnD">
+            <div class="card_box dnd_card">
+                <div class="dnd_foto_box">
+                    <img class="foto" src="png/han.jpg" alt="персонаж днд">
+                </div>
+                <div class="dnd_text_box">
+                    <h1>Персонаж DnD</h1>
+                    <div class="dnd_lore_space">
+                        <p> Имя: Хан</p>
+                        <p>Возраст: на вид что то около 20-22</p>
+                        <p>Расса: Тифлин</p>
+                        <p>Класс: Монах</p>
+                        <p>Как придумал: Вдохновился персонажем из валововского Дэдлок, а именно Аполо плюс нравится класс монаха отсюда и поиявилось это чудо, в последствии листая пинтерест нашёл идеальный рефернес его визуала.</p>
+                    </div>
+                </div>
             </div>
         </section>
-    </div>
 
-    <!-- Новый блок: сетка из 4 вертикальных карточек -->
-    <section class="cards-grid">
-        <div class="card-vertical">
-            <div class="card-vertical-img">
-                <img src="./img/artworks-000298749006-5gqxt7-t500x500.jpg" alt="Кот в хлебе">
-            </div>
-            <h3 class="card-vertical-title">Хлебный кот</h3>
-            <p class="card-vertical-desc">Мастер маскировки среди батонов и буханок.</p>
-            <a href="#" class="card-vertical-btn">Подробнее</a>
+        <!-- разделитель до и после -->
+        <div class="razdelitel_box">
+            <img class="razdelitel_foto" src="png/pohuy.png" alt="до и после">
         </div>
 
-        <div class="card-vertical">
-            <div class="card-vertical-img">
-                <img src="./img/images.jpg" alt="Удивленный кот" class="cat-surprised">
-            </div>
-            <h3 class="card-vertical-title">Удивленный кот</h3>
-            <p class="card-vertical-desc">Постоянно пребывает в глубоком шоке от происходящего.</p>
-            <a href="#" class="card-vertical-btn">Подробнее</a>
-        </div>
+        <!-- раздел Budha -->
+        <section id="budha" class="Budha">
+            <h1 class="budha_title">Еще нравится философия буддизма</h1>
 
-        <div class="card-vertical">
-            <div class="card-vertical-img">
-                <img src="./img/image copy.png" alt="Сплюш">
+            <!-- карточки с цитатами -->
+            <div class="citati_grid">
+                <div class="card_box">
+                    <p>Нравится современная более филосовская интрпертация буддизма, когда акцент делается на работе над собой и если какие то практики и применяются то напрвлены на самосовершенствование</p>
+                </div>
+                <div class="card_box card_revers">
+                    <p>Раздражает же появившаяся нынче двойственность. Кто то упорно доказывает что это религия со своими обрядами и т.п. Другие же наоборот уверены что это давно только филосовское направление из за отсутствия конкретного теестического Бога.. Всё это создаёт дикую путаницу при попытках углубиться в суть</p>
+                </div>
+                <div class="card_box">
+                    <p>по мне так всё это муть какая то мне просто нравятся мемы с буддной</p>
+                </div>
             </div>
-            <h3 class="card-vertical-title">Кот Сплюш</h3>
-            <p class="card-vertical-desc">Эксперт по сну и полному невдуплению.</p>
-            <a href="#" class="card-vertical-btn">Подробнее</a>
-        </div>
 
-        <div class="card-vertical">
-            <div class="card-vertical-img">
-                <img src="./img/image.png" alt="Жмяк">
+            <!-- пара боксов для будущих фоток -->
+            <div class="budha_foto_grid">
+                <div class="foto_box empty_foto_box">
+                    <span>Место для фотки 1</span>
+                </div>
+                <div class="foto_box empty_foto_box">
+                    <span>Место для фотки 2</span>
+                </div>
             </div>
-            <h3 class="card-vertical-title">Главный Жмяк</h3>
-            <p class="card-vertical-desc">Создатель и вдохновитель этого прекрасного сайта.</p>
-            <a href="#" class="card-vertical-btn">Подробнее</a>
-        </div>
-    </section>
-</main>
-
-<footer>
-</footer>
+        </section>
+        <!-- блок с GET и DELETE запросами -->
+        <section class="api_box">
+            <div class="card_box">
+                <h2>Тест GET и DELETE</h2>
+                <button id="get_btn" class="api_btn">Загрузить (GET)</button>
+        
+        <!-- добавит список элементов -->
+                <ul id="items_list" class="api_list"></ul>
+            </div>
+        </section>
+    </main>
 
 </body>
 </html>

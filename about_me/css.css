@@ -1,0 +1,422 @@
+/* ШРИФТЫ*/
+@font-face {
+    font-family: 'Agressive-BOLD';
+    src: url('fonts/agressive/Black Diamond.otf') format('opentype');
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Agressive-normal';
+    src: url('fonts/agressive/AR_ZOZH.ttf') format('truetype');
+    font-display: swap;
+}
+@font-face {
+    font-family: 'uyutni-BOLD';
+    src: url('fonts/uyutni/UraBumBumSP.otf') format('opentype');
+    font-display: swap;
+}
+@font-face {
+    font-family: 'uyutni-normal';
+    src: url('fonts/uyutni/Chair406.otf') format('opentype');
+    font-display: swap;
+}
+
+/*ПЕРЕМЕННЫЕ*/
+:root {
+    --background-color: #151311;
+    --akcent-color: #4B262F;
+    --text-background: #EED3BA;
+    --budha-akcent-color: #0F3D3A;
+}
+
+* {
+    text-decoration: none;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: var(--background-color);
+    color: var(--text-background);
+    font-family: 'Agressive-normal', sans-serif;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-background);
+}
+
+h1, h2 {
+    font-family: 'Agressive-BOLD', sans-serif;
+    font-weight: normal;
+}
+
+/* ШАПКА*/
+header {
+    padding: 1rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    display: flex;
+    justify-content: space-around;
+    font-family: 'Agressive-BOLD', sans-serif;
+    font-size: x-large;
+    border: 5px var(--akcent-color) solid;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+    border-top: none;
+    background-color: var(--background-color);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .wtext {
+    padding: 0.4rem 0.8rem;
+    margin-top: 0;
+    transition: color 0.2s ease;
+}
+
+header .wtext:hover {
+    color: var(--akcent-color);
+}
+
+
+/* БАЗОВЫЕ КЛАССЫ ТЕКСТА, ФОТО И КАРТОЧЕК*/
+
+
+.wtext {
+    color: var(--text-background);
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+.wtext h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.wtext p {
+    font-size: 1.2rem;
+    justify-content: center;
+}
+
+.foto_boxbox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.foto_box {
+    margin: 2rem;
+    width: min(35rem, 90%);
+    height: 35rem;
+    border: 5px var(--akcent-color) solid;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.foto {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* Обычная карточка */
+
+
+.card_box {
+    border: 5px var(--akcent-color) solid;
+    border-radius: 12px;
+    padding: 1.5rem;
+    background-color: var(--background-color);
+    color: var(--text-background);
+}
+
+/* Реверс-карточка: фон цвета --text-background, текст цвета --background-color */
+.card_revers {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 5px var(--akcent-color) solid;
+    background-color: var(--text-background);
+    color: var(--background-color);
+}
+
+
+/*1. ABOUT ME*/
+
+
+.me {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    color: var(--text-background);
+    padding: 2rem 1rem;
+}
+
+
+/*2. УЗКИЙ РАЗДЕЛ С МУЗЫКОЙ*/
+
+
+.music_box {
+    margin: 2rem 1rem;
+    padding: 1.5rem;
+    border: 5px var(--akcent-color) solid;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    text-align: center;
+}
+
+.music_box .wtext {
+    margin-top: 0;
+    padding: 0;
+}
+
+.music_select {
+    background-color: var(--background-color);
+    color: var(--text-background);
+    border: 3px var(--akcent-color) solid;
+    border-radius: 12px;
+    padding: 0.6rem 1.5rem;
+    font-family: 'Agressive-normal', sans-serif;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+
+/* 3. РАЗДЕЛ JDM*/
+
+
+.JDM {
+    padding: 2rem 1rem;
+}
+
+.jdm_head {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.jdm_foto_box {
+    height: 28rem;
+}
+
+.video_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin: 0 2rem 2rem 2rem;
+}
+
+.video_item {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 8px;
+    margin-bottom: 0.8rem;
+    background-color: #000;
+    object-fit: cover;
+    display: block;
+}
+
+.car_card {
+    margin: 0 2rem;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.car_foto_box {
+    height: 30rem;
+    border: 3px var(--akcent-color) solid;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.car_text h2 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+}
+
+
+
+/*4. РАЗДЕЛ DnD*/
+
+
+.DnD {
+    padding: 2rem 1rem;
+}
+
+.dnd_card {
+    margin: 0 2rem;
+    display: grid;
+    grid-template-columns: 24rem 1fr;
+    gap: 2rem;
+}
+
+.dnd_foto_box {
+    height: 30rem;
+    border: 3px var(--akcent-color) solid;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.dnd_text_box {
+    display: flex;
+    flex-direction: column;
+}
+
+.dnd_text_box h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.dnd_lore_space {
+    flex: 1;
+    min-height: 18rem;
+    padding: 1.2rem;
+    border: 3px dashed var(--akcent-color);
+    border-radius: 12px;
+}
+
+
+/*5. РАЗДЕЛИТЕЛЬНАЯ КАРТИНКА (ДО И ПОСЛЕ)*/
+
+
+.razdelitel_box {
+    width: 100%;
+    margin: 3rem 0;
+}
+
+.razdelitel_foto {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+/* 6. РАЗДЕЛ BUDHA (зелёный акцент + уютные шрифты)*/
+
+
+.Budha {
+    padding: 2rem 1rem 4rem 1rem;
+    font-family: 'uyutni-normal', sans-serif;
+}
+
+.budha_title {
+    font-family: 'uyutni-BOLD', sans-serif;
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.citati_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin: 0 2rem 2.5rem 2rem;
+}
+
+/* Перекрашиваем рамки в зелёный акцент внутри Budha */
+.Budha .card_box,
+.Budha .card_revers,
+.Budha .foto_box {
+    border-color: var(--budha-akcent-color);
+    margin-top: 0;
+}
+
+.budha_foto_grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin: 0 2rem;
+}
+
+.empty_foto_box {
+    margin: 0;
+    width: 100%;
+    height: 22rem;
+    border-style: dashed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+
+/*АДАПТИВ ПОД ПЛАНШЕТЫ*/
+   
+
+@media (max-width: 1180px) {
+    header {
+        font-size: large;
+        padding: 0.8rem;
+    }
+
+    .wtext h1 {
+        font-size: 2.3rem;
+    }
+
+    /* Уменьшаем квадратные боксы под фото, чтобы не вылезали за экран */
+    .foto_box {
+        width: 100%;
+        height: 26rem;
+        margin: 1rem;
+    }
+
+    .jdm_foto_box {
+        height: 22rem;
+    }
+
+    /* Видео и цитаты переводим из 3 колонок в 2 */
+    .video_grid,
+    .citati_grid {
+        grid-template-columns: repeat(2, 1fr);
+        margin: 0 1rem 2rem 1rem;
+    }
+
+    /* Карточку машины и DnD делаем более компактными по ширине */
+    .car_card {
+        margin: 0 1rem;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .dnd_card {
+        margin: 0 1rem;
+        grid-template-columns: 18rem 1fr;
+    }
+
+    .dnd_foto_box {
+        height: 24rem;
+    }
+
+    .budha_foto_grid {
+        margin: 0 1rem;
+    }
+}
+
+/*АДАПТИВ ПОД ТЕЛЕФОНЫ */
+
+
+@media (max-width: 900px) {
+    .me,
+    .jdm_head,
+    .video_grid,
+    .car_card,
+    .dnd_card,
+    .citati_grid,
+    .budha_foto_grid {
+        grid-template-columns: 1fr;
+    }
+
+    .foto_box {
+        height: 25rem;
+    }
+}
+
